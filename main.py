@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Hi. Day seven, no water. I have wilted in three languages, made peace with the cactus, and left you out of my will. The fern saw everything."
+TEXT = "Water me, don't water me. I have made my peace with the windowsill and whatever is left of the light."
 
 
 def main() -> None:

@@ -1,9 +1,9 @@
-# houseplant-complaint-line
+# houseplant-given-up-line
 
-[![make.fun u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
-[![rank](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/eightman999/houseplant-complaint-line/rank.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
-[![reward](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/eightman999/houseplant-complaint-line/reward.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+[![make.fun u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/eightman999/houseplant-given-up-line/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/eightman999/houseplant-given-up-line/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
 
-An entry for [make.fun's u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d).
+An entry for [make.fun's u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22).
 
-`main.py` writes one line to `/output/entry.txt`: one funny line: the text message your houseplant sends after a week without water.
+`main.py` writes one line to `/output/entry.txt`: one line spoken by a houseplant that has quietly given up.

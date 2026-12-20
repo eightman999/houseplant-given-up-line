@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Water me, don't water me. I have made my peace with the windowsill and whatever is left of the light."
+TEXT = "Go ahead, forget the watering can again — I've already written my will and left everything to the dust on my leaves."
 
 
 def main() -> None:
